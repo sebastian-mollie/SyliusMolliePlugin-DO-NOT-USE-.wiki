@@ -13,6 +13,7 @@ Here we will guide you through the need to knows about the plugin for Sylius.
 - [Apple Pay](Apple-Pay)
 - [Apple Pay Direct](Apple-Pay-Direct)
 - [Credit Card](Credit-Card)
+- [Vouchers](Vouchers)
 
 ## Others
 - [Commands](Commands)
