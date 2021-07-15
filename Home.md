@@ -16,6 +16,7 @@ Here we will guide you through the need to knows about the plugin for Sylius.
 - [Vouchers](Vouchers)
 
 ## Others
+- [Onboarding Tour](Onboarding-Tour)
 - [Commands](Commands)
 - [Refunds](Refunds)
 - [Developer Guide](Developer-Guide)
