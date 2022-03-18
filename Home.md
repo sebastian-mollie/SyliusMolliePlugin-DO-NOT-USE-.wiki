@@ -20,6 +20,7 @@ Here we will guide you through the need to knows about the plugin for Sylius.
 - [Commands](Commands)
 - [Refunds](Refunds)
 - [Developer Guide](Developer-Guide)
+- [Subscriptions](Subscriptions)
 
 ## Help
 - [Support](Support)
