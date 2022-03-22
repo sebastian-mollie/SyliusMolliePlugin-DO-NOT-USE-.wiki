@@ -7,4 +7,4 @@ Subscription is special type of payment, that allows to sell same product(s) in 
 **Mollie Subscriptions** allows your customers to buy certain products based on **each** product variant's recurring configuration, with one time user's consent.
 
 ## CRON requirements
-* [Commands](../Commands)
+* [Commands](../wiki/Commands)
