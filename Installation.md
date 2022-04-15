@@ -140,7 +140,7 @@ use Sylius\Component\Core\Model\Order as BaseOrder;
 
 class Order extends BaseOrder implements OrderInterface
 {
-    use OrderTrait;
+    use AbandonedEmailOrderTrait;
 }
 ```
 Or this way if you use annotations:
@@ -164,7 +164,7 @@ use Sylius\Component\Core\Model\Order as BaseOrder;
  */
 class Order extends BaseOrder implements OrderInterface
 {
-    use OrderTrait;
+    use AbandonedEmailOrderTrait;
 }
 ```
 
